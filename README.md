@@ -1,8 +1,10 @@
+
+
 Agenda
 ======
  - Intro
  - Problem specification (solution FP with Spring)
-     * fp/spring
+     * fp/spring (RestResponseEntityExceptionHandler)
  - Intro to Scala
      * test/fp/basics
      * test/fp/typeclasses/MaybeSpec
@@ -61,4 +63,3 @@ Generic programming
 
 
 [Read more](https://gist.github.com/jdegoes/97459c0045f373f4eaf126998d8f65dc)
-
